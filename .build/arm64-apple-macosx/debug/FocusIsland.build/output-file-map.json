@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/master.swiftdeps"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/FocusIslandApp.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.dia"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandPanelController.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.dia"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandView.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.dia"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/MenuBarView.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.dia"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/PomodoroManager.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.dia"
+  },
+  "/Users/emremiraccakir/focus_ısland/FocusIsland/SettingsView.swift": {
+    "dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.d",
+    "object": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.dia"
+  }
+}

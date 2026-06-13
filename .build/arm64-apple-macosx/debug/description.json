@@ -1,0 +1,358 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.FocusIsland-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/sources",
+      "importPath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/FocusIslandApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/MenuBarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/PomodoroManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "FocusIsland",
+      "moduleOutputPath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/Modules/FocusIsland.swiftmodule",
+      "objects" : [
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.swift.o",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.swift.o",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.swift.o",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.swift.o",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.swift.o",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "FocusIsland_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "focus_ısland"
+      ],
+      "outputFileMapPath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/Modules/FocusIsland.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/FocusIslandApp.swift",
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandPanelController.swift",
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandView.swift",
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/MenuBarView.swift",
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/PomodoroManager.swift",
+        "/Users/emremiraccakir/focus_ısland/FocusIsland/SettingsView.swift"
+      ],
+      "tempsPath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "FocusIsland" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "FocusIsland",
+      "-package-name",
+      "focus_ısland",
+      "-c",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/FocusIslandApp.swift",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandPanelController.swift",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandView.swift",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/MenuBarView.swift",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/PomodoroManager.swift",
+      "/Users/emremiraccakir/focus_ısland/FocusIsland/SettingsView.swift",
+      "-I",
+      "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "FocusIsland_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "focus_ısland",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "FocusIsland" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland-entitlement.plist"
+    },
+    "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/FocusIslandApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/IslandView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/MenuBarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/PomodoroManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/FocusIsland/SettingsView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/sources"
+    },
+    "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/FocusIslandApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/IslandView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/MenuBarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/PomodoroManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.build/SettingsView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/FocusIsland.product/Objects.LinkFileList"
+    },
+    "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/emremiraccakir/focus_ısland/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
